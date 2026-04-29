@@ -1,0 +1,21 @@
+{
+  "crypto": {
+    "binance": {
+      "baseUrl": "https://api.binance.com/api/v3",
+      "defaultSymbols": ["BTCUSDT", "ETHUSDT", "BNBUSDT", "SOLUSDT", "XRPUSDT"]
+    },
+    "coingecko": {
+      "baseUrl": "https://api.coingecko.com/api/v3",
+      "defaultSymbols": ["bitcoin", "ethereum", "binancecoin", "solana", "ripple"]
+    }
+  },
+  "stocks": {
+    "alphaVantage": {
+      "baseUrl": "https://www.alphavantage.co/query",
+      "defaultSymbols": ["AAPL", "GOOGL", "MSFT", "AMZN", "TSLA", "NVDA", "SPY", "QQQ"]
+    }
+  },
+  "forex": {
+    "defaultPairs": ["EUR/USD", "GBP/USD", "USD/JPY", "USD/CHF", "AUD/USD", "USD/CAD"]
+  }
+}
